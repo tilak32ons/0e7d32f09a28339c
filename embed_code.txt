@@ -1,0 +1,8 @@
+Video URL:
+https://tilak32ons.github.io/player/?list=https://raw.githubusercontent.com/tilak32ons/0e7d32f09a28339c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://tilak32ons.github.io/player/?list=https://raw.githubusercontent.com/tilak32ons/0e7d32f09a28339c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (MoviesVerse.Me): https://user-images.lasyhost.tech/subtitles/2c377b8845957b825ae7ddd56a97ce4e.srt
